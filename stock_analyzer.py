@@ -372,11 +372,6 @@ def main():
     # Display results
     if results:
         analyzer.print_analysis_results(results)
-        
-        print(f"\n{Fore.YELLOW}{Style.BRIGHT}DISCLAIMER:{Style.RESET_ALL}")
-        print("This analysis is for educational purposes only and should not be considered")
-        print("as financial advice. Always conduct your own research and consult with")
-        print("financial professionals before making investment decisions.")
     
     return 0
 

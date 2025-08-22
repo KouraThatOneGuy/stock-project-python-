@@ -34,20 +34,47 @@ pip install -r requirements.txt
 
 ## Usage
 
-### Command Line Usage
+### Method 1: Direct Usage (Recommended)
 
-Analyze specific stocks by providing ticker symbols as arguments:
+First, activate the virtual environment, then run the analyzer:
 
 ```bash
+# Navigate to the project directory
+cd /Users/admin/Documents/stock-project
+
+# Activate virtual environment
+source venv/bin/activate
+
+# Run the analyzer
 python stock_analyzer.py AAPL GOOGL MSFT TSLA
+```
+
+### Method 2: Using Convenience Scripts
+
+**Option A: Python wrapper (cross-platform):**
+```bash
+# Can be run from anywhere
+python3 /Users/admin/Documents/stock-project/run.py AAPL GOOGL MSFT
+```
+
+**Option B: Bash script (Unix/Mac/Linux only):**
+```bash
+# Must be run from the project directory
+cd /Users/admin/Documents/stock-project
+./run.sh AAPL GOOGL MSFT
 ```
 
 ### Interactive Mode
 
-Run the program without arguments for interactive mode:
+Run without arguments for interactive mode:
 
 ```bash
+# After activating virtual environment
 python stock_analyzer.py
+
+# Or using wrapper scripts
+python3 run.py
+./run.sh
 ```
 
 Then enter stock symbols when prompted:
